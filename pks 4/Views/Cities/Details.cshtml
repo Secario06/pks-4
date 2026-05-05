@@ -1,0 +1,42 @@
+@model City
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<a class="back-link" asp-controller="Cities" asp-action="Index">← Все города</a>
+
+<section class="detail-hero">
+    <img src="@Model.PhotoUrl" alt="Фотография города @Model.Name" />
+    <div class="detail-copy">
+        <p class="eyebrow">@Model.Region</p>
+        <h1>@Model.Name</h1>
+        <p class="population">Население: @Model.Population.ToString("N0") чел.</p>
+        <p>@Model.History</p>
+    </div>
+    <aside class="coat-panel">
+        <span>Герб</span>
+        <img src="@Model.CoatOfArmsUrl" alt="Герб города @Model.Name" />
+    </aside>
+</section>
+
+<section class="content-section">
+    <div class="section-title">
+        <p class="eyebrow">Маршрут</p>
+        <h2>Достопримечательности</h2>
+    </div>
+
+    <div class="attraction-list">
+        @foreach (var attraction in Model.Attractions.OrderBy(attraction => attraction.Name))
+        {
+            <article class="attraction-card">
+                <img src="@attraction.PhotoUrl" alt="Фотография: @attraction.Name" />
+                <div>
+                    <h3>@attraction.Name</h3>
+                    <p>@attraction.ShortDescription</p>
+                    <a class="btn btn-outline-primary" asp-controller="Attractions" asp-action="Details" asp-route-id="@attraction.Id">Открыть</a>
+                </div>
+            </article>
+        }
+    </div>
+</section>

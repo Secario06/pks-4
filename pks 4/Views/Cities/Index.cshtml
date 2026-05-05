@@ -1,0 +1,53 @@
+@model IReadOnlyList<City>
+
+@{
+    ViewData["Title"] = "Города";
+    var search = ViewData["Search"] as string;
+}
+
+<section class="page-heading">
+    <div>
+        <p class="eyebrow">Интерактивный справочник</p>
+        <h1>Города России</h1>
+        <p class="lead">Выберите город, чтобы посмотреть историю, герб, фотографии и достопримечательности.</p>
+    </div>
+</section>
+
+<form class="search-panel" asp-controller="Cities" asp-action="Index" method="get">
+    <label class="form-label" for="search">Поиск по названию города</label>
+    <div class="input-group">
+        <input class="form-control" id="search" name="search" value="@search" placeholder="Например, Казань" />
+        <button class="btn btn-primary" type="submit">Найти</button>
+        <a class="btn btn-outline-secondary" asp-controller="Cities" asp-action="Index">Сбросить</a>
+    </div>
+</form>
+
+@if (Model.Count == 0)
+{
+    <div class="empty-state">
+        <h2>Города не найдены</h2>
+        <p>Попробуйте изменить поисковый запрос.</p>
+    </div>
+}
+else
+{
+    <div class="city-grid">
+        @foreach (var city in Model)
+        {
+            <article class="city-card">
+                <img src="@city.PhotoUrl" alt="Фотография города @city.Name" />
+                <div class="city-card-body">
+                    <div>
+                        <h2>@city.Name</h2>
+                        <p class="muted">@city.Region</p>
+                    </div>
+                    <dl>
+                        <dt>Население</dt>
+                        <dd>@city.Population.ToString("N0") чел.</dd>
+                    </dl>
+                    <a class="btn btn-primary w-100" asp-controller="Cities" asp-action="Details" asp-route-id="@city.Id">Подробнее</a>
+                </div>
+            </article>
+        }
+    </div>
+}

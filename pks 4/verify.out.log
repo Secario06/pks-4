@@ -1,0 +1,34 @@
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Cities" AS "c")
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5241
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\mirea\pks\pks 4\pks 4
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+      FROM "Cities" AS "c"
+      ORDER BY "c"."Name"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Id" = @id
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"

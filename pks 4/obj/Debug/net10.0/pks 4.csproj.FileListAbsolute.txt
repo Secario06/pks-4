@@ -1,0 +1,198 @@
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\appsettings.Development.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\appsettings.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\pks 4.staticwebassets.runtime.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\pks 4.staticwebassets.endpoints.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\pks 4.exe
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\pks 4.deps.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\pks 4.runtimeconfig.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\pks 4.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\pks 4.pdb
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\Microsoft.Data.Sqlite.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\SQLitePCLRaw.batteries_v2.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\SQLitePCLRaw.core.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.csproj.AssemblyReference.cache
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.GeneratedMSBuildEditorConfig.editorconfig
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.AssemblyInfoInputs.cache
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.AssemblyInfo.cs
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.csproj.CoreCompileInputs.cache
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.MvcApplicationPartsAssemblyInfo.cache
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.RazorAssemblyInfo.cache
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.RazorAssemblyInfo.cs
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\scopedcss\bundle\pks 4.styles.css
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\scopedcss\projectbundle\pks 4.bundle.scp.css
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\3zhw8xfopu-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\sv135v9xsr-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\ukibvwg1jl-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\0298xboxfo-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\z384i7dhfi-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\1yn92so2oo-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\q4hu8rscpt-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\gc0jnzrf7d-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\txo0audelg-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\x04g36rbjm-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\skkle50wbf-{0}-ub07r2b239-ub07r2b239.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\xiy421ec3k-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\15uclpsgim-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\lfsrgzoe6j-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\ekt50pbok8-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\c30zm7qvlv-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\0vbv6lfqxe-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\gss2g51z2n-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\vnpv69w0e0-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\q9gctrper4-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\n5kwabxh3s-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\d0vub7a47n-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\vj1nmbhpa0-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\i9kpxbdi54-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\h1llkn4xio-{0}-06098lyss8-06098lyss8.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\6wfqwnz6hr-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\6rz6i25g90-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\40azcggoo8-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\qncqn8gksx-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\xhmzgfibph-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\mp1nigjhsr-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\1ujzf01onn-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\kuunmqia3o-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\pz0r1esu19-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\w87p0hx1n4-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\z3o9momvnh-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\41j84x0lxp-{0}-493y06b0oq-493y06b0oq.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\jheumdljl7-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\82kg3auv5m-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\a423dqq4gw-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\zpas7axyxw-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\usxsm8xt7w-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\m0koys8yez-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\z52qss2srk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\wn37gmttoq-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\gwnh1a2fts-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\kmraqsb4sj-{0}-47otxtyo56-47otxtyo56.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\ub63kz505l-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\2zl21nzpoi-{0}-356vix0kms-356vix0kms.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\ridr8kbswd-{0}-83jwlth58m-83jwlth58m.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\t8js6xkvoi-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\mkk2ge5a8q-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\ehayf0ufai-{0}-ag7o75518u-ag7o75518u.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\71xz5r3z2x-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\4a9x25thtj-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\8i1qht8qbd-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\2gz5f5lb1e-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\2b5xi4u88n-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\wep5hsfm8s-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\q5ba7tim87-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\5fariueeqp-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\nu0kxu33j1-{0}-k7bx7nlzmo-k7bx7nlzmo.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\kl025eun8m-{0}-k7bx7nlzmo-k7bx7nlzmo.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\staticwebassets.build.json
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\staticwebassets.development.json
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\swae.build.ex.cache
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.csproj.Up2Date
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.dll
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\refint\pks 4.dll
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.pdb
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\pks 4.genruntimeconfig.cache
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\ref\pks 4.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\appsettings.Development.json
+D:\mirea\pks\pks 4\pks 4\verify-build\appsettings.json
+D:\mirea\pks\pks 4\pks 4\verify-build\pks 4.staticwebassets.runtime.json
+D:\mirea\pks\pks 4\pks 4\verify-build\pks 4.staticwebassets.endpoints.json
+D:\mirea\pks\pks 4\pks 4\verify-build\pks 4.exe
+D:\mirea\pks\pks 4\pks 4\verify-build\pks 4.deps.json
+D:\mirea\pks\pks 4\pks 4\verify-build\pks 4.runtimeconfig.json
+D:\mirea\pks\pks 4\pks 4\verify-build\pks 4.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\pks 4.pdb
+D:\mirea\pks\pks 4\pks 4\verify-build\Microsoft.Data.Sqlite.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\Microsoft.EntityFrameworkCore.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\Microsoft.EntityFrameworkCore.Relational.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\Microsoft.Extensions.DependencyModel.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\SQLitePCLRaw.batteries_v2.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\SQLitePCLRaw.core.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-arm\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-armel\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-riscv64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-x64\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\linux-x86\native\libe_sqlite3.so
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\win-arm\native\e_sqlite3.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\win-arm64\native\e_sqlite3.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\win-x64\native\e_sqlite3.dll
+D:\mirea\pks\pks 4\pks 4\verify-build\runtimes\win-x86\native\e_sqlite3.dll
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\verify-build\appsettings.Development.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\verify-build\appsettings.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\verify-build\pks 4.deps.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\verify-build\pks 4.runtimeconfig.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\verify-build\pks 4.staticwebassets.endpoints.json
+D:\mirea\pks\pks 4\pks 4\bin\Debug\net10.0\verify-build\pks 4.staticwebassets.runtime.json
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\qgdef36gn1-{0}-0alw4yfqwt-0alw4yfqwt.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\ggluy07b9f-{0}-fgswfavgx6-fgswfavgx6.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\fp9as956hh-{0}-ve5xndztpr-ve5xndztpr.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\exqjp4k0ex-{0}-ag1p1xlpfn-ag1p1xlpfn.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\22w70jc855-{0}-pg8ajfj4fq-pg8ajfj4fq.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\pii492b8wb-{0}-lby8l8b4ky-lby8l8b4ky.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\vprx4xl9df-{0}-wipyvygzn7-wipyvygzn7.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\5ppfw580fn-{0}-jeg73l3dl9-jeg73l3dl9.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\oo9i59rw67-{0}-kv20ypmdg8-kv20ypmdg8.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\db57zz5c87-{0}-qi84bm3zuo-qi84bm3zuo.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\4n4ipq7hqp-{0}-lyz9838byr-lyz9838byr.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\038hxneb8d-{0}-6q0ho1jfsq-6q0ho1jfsq.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\robg2mvhbi-{0}-erywt4z49j-erywt4z49j.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\9i90f6fptn-{0}-m1686b2fbg-m1686b2fbg.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\ig8ammq9co-{0}-ezxjjif0ow-ezxjjif0ow.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\iit168sdhv-{0}-iv7yp4a7o4-iv7yp4a7o4.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\t1kv0y9siv-{0}-s4gpsr2ywo-s4gpsr2ywo.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\zzrbiz6mi3-{0}-dpqgkd5prd-dpqgkd5prd.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\afptz6ojt1-{0}-by67859w9k-by67859w9k.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\g1jca2oh9m-{0}-8u3jw4m9ei-8u3jw4m9ei.gz
+D:\mirea\pks\pks 4\pks 4\obj\Debug\net10.0\compressed\125jnbwrxw-{0}-f1swbir0lz-f1swbir0lz.gz

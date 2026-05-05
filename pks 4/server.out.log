@@ -1,0 +1,284 @@
+Используются параметры запуска из D:\mirea\pks\pks 4\pks 4\Properties\launchSettings.json...
+Сборка…
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@seedCity_Name='?' (Size = 6)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Name" = @seedCity_Name
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@seedCity_Name='?' (Size = 15)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Name" = @seedCity_Name
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@seedCity_Name='?' (Size = 6)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Name" = @seedCity_Name
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@seedCity_Name='?' (Size = 4)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Name" = @seedCity_Name
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@seedCity_Name='?' (Size = 15)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Name" = @seedCity_Name
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@seedCity_Name='?' (Size = 12)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Name" = @seedCity_Name
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@seedCity_Name='?' (Size = 11)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Name" = @seedCity_Name
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@seedCity_Name='?' (Size = 11)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Name" = @seedCity_Name
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@seedCity_Name='?' (Size = 9)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Name" = @seedCity_Name
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@seedCity_Name='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Name" = @seedCity_Name
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 24)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Cities" SET "CoatOfArmsUrl" = @p0
+      WHERE "Id" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Cities" SET "CoatOfArmsUrl" = @p0
+      WHERE "Id" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 23)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Cities" SET "CoatOfArmsUrl" = @p0
+      WHERE "Id" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 23)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Cities" SET "CoatOfArmsUrl" = @p0
+      WHERE "Id" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 24)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Cities" SET "CoatOfArmsUrl" = @p0
+      WHERE "Id" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 30)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Cities" SET "CoatOfArmsUrl" = @p0
+      WHERE "Id" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 83)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Cities" SET "CoatOfArmsUrl" = @p0
+      WHERE "Id" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 29)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Cities" SET "CoatOfArmsUrl" = @p0
+      WHERE "Id" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 69)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Cities" SET "CoatOfArmsUrl" = @p0
+      WHERE "Id" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 25)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Cities" SET "CoatOfArmsUrl" = @p0
+      WHERE "Id" = @p1
+      RETURNING 1;
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5240
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\mirea\pks\pks 4\pks 4
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+      FROM "Cities" AS "c"
+      ORDER BY "c"."Name"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+      FROM "Cities" AS "c"
+      ORDER BY "c"."Name"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+      FROM "Cities" AS "c"
+      ORDER BY "c"."Name"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Id" = @id
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Id" = @id
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+      FROM "Cities" AS "c"
+      ORDER BY "c"."Name"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Id" = @id
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Id" = @id
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Id" = @id
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice", "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+      FROM "Attractions" AS "a"
+      INNER JOIN "Cities" AS "c" ON "a"."CityId" = "c"."Id"
+      WHERE "a"."Id" = @id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Id" = @id
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+      FROM "Cities" AS "c"
+      ORDER BY "c"."Name"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c0"."Id", "c0"."CoatOfArmsUrl", "c0"."History", "c0"."Name", "c0"."PhotoUrl", "c0"."Population", "c0"."Region", "a"."Id", "a"."CityId", "a"."History", "a"."Name", "a"."OpeningHours", "a"."PhotoUrl", "a"."ShortDescription", "a"."TicketPrice"
+      FROM (
+          SELECT "c"."Id", "c"."CoatOfArmsUrl", "c"."History", "c"."Name", "c"."PhotoUrl", "c"."Population", "c"."Region"
+          FROM "Cities" AS "c"
+          WHERE "c"."Id" = @id
+          LIMIT 1
+      ) AS "c0"
+      LEFT JOIN "Attractions" AS "a" ON "c0"."Id" = "a"."CityId"
+      ORDER BY "c0"."Id"

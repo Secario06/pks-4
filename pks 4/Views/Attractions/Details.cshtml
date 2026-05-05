@@ -1,0 +1,31 @@
+@model Attraction
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<a class="back-link" asp-controller="Cities" asp-action="Details" asp-route-id="@Model.CityId">← @Model.City?.Name</a>
+
+<section class="detail-hero attraction-hero">
+    <img src="@Model.PhotoUrl" alt="Фотография: @Model.Name" />
+    <div class="detail-copy">
+        <p class="eyebrow">@Model.City?.Name</p>
+        <h1>@Model.Name</h1>
+        <p>@Model.History</p>
+    </div>
+</section>
+
+<section class="info-grid">
+    <article>
+        <span>Часы работы</span>
+        <strong>@Model.OpeningHours</strong>
+    </article>
+    <article>
+        <span>Стоимость посещения</span>
+        <strong>@Model.TicketPrice</strong>
+    </article>
+    <article>
+        <span>Кратко</span>
+        <strong>@Model.ShortDescription</strong>
+    </article>
+</section>
